@@ -11,6 +11,11 @@ too long and it shakes free. Fill the cooler, sell the catch, upgrade rod,
 line, bait, lure, lantern and cooler, and chase rarer water as the light
 turns gold. Seventeen species swim the harbour, from the Harbour Sprat to
 the Tide Leviathan, across shifting weather and a full dawn-to-dusk day.
+The harbour is painted live on canvas: a travelling sun with a glittering
+reflection path, dusk stars and homeward gulls, light rays and caustics
+under the surface, and hooked fish that grow with their weight — leapers
+arc clear of the water in a crown of spray, wearing a rarity aura and a
+name tag while the angler leans back against the line.
 
 ## How to play
 
